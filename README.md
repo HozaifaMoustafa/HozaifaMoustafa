@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=160&section=header&text=Hozaifa%20Moustafa&fontSize=48&fontColor=0D1117&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Data%20Scientist&descAlignY=60&descSize=18" alt="Header" width="100%" />
+<img src="assets/header.svg" alt="Hozaifa Moustafa — Full-Stack Data Scientist" width="100%" />
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Hozaifa+Moustafa+%F0%9F%91%8B;Full-Stack+Data+Scientist;Data+pipelines+%C2%B7+Machine+Learning+%C2%B7+Web+apps;Based+in+Alexandria%2C+Egypt+%F0%9F%87%AA%F0%9F%87%AC)
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2800&pause=900&color=38BDAE&center=true&vCenter=true&width=700&lines=%3E+building+end-to-end+data+pipelines;%3E+training+machine+learning+models;%3E+shipping+full-stack+web+apps;%3E+always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=HozaifaMoustafa&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=HozaifaMoustafa&color=70A5FD&style=for-the-badge&label=PROFILE+VIEWS&labelColor=1A1B27" alt="Profile Views" />
+<a href="https://github.com/HozaifaMoustafa?tab=followers"><img src="https://img.shields.io/github/followers/HozaifaMoustafa?style=for-the-badge&logo=github&color=BF91F3&labelColor=1A1B27&label=FOLLOWERS" alt="Followers" /></a>
 
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## 🚀 About Me
 
@@ -19,7 +20,7 @@
 - 🌐 Portfolio: **[HozaifaDev.github.io/MyPortfolio](https://HozaifaDev.github.io/MyPortfolio/)**
 - 📍 Alexandria, Egypt · 🤝 Open to collaboration on data and AI projects
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## 🌟 Featured Projects
 
@@ -50,13 +51,13 @@
       <p>The template I built my resume with. Fork it and build yours too!</p>
       <p>
         <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
-        <img src="https://img.shields.io/github/stars/HozaifaMoustafa/hozaifamoustafa-resume-latex?style=flat-square&color=00D9FF&logo=github" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/HozaifaMoustafa/hozaifamoustafa-resume-latex?style=flat-square&color=BF91F3&labelColor=1A1B27&logo=github" alt="Stars" />
       </p>
     </td>
   </tr>
 </table>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## 🛠 Tech Stack
 
@@ -99,36 +100,39 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats-eight-pied.vercel.app/api?username=HozaifaMoustafa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&include_all_commits=true&count_private=true&cache_seconds=1800" alt="GitHub Stats" width="48%" />
-<img src="https://streak-stats.demolab.com?user=HozaifaMoustafa&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF" alt="GitHub Streak" width="48%" />
+<img src="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/profile-cards/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" width="49%" />
+<img src="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/profile-cards/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" width="49%" />
 
-<img src="https://github-readme-stats-eight-pied.vercel.app/api/top-langs/?username=HozaifaMoustafa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&langs_count=8&cache_seconds=1800" alt="Top Languages" width="48%" />
+<img src="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/profile-cards/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per Language" width="49%" />
+<img src="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/profile-cards/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Language" width="49%" />
 
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-trophies.vercel.app/?username=HozaifaMoustafa&theme=tokyonight&no-frame=true&column=7&margin-w=10&margin-h=10" alt="Trophies" />
+<img src="https://github-trophies.vercel.app/?username=HozaifaMoustafa&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="Trophies" width="100%" />
 
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HozaifaMoustafa&theme=tokyonight" alt="Contribution Activity" width="100%" />
+<img src="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/profile-cards/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contribution Activity" width="100%" />
+
+<img src="https://streak-stats.demolab.com?user=HozaifaMoustafa&theme=tokyonight&hide_border=true&background=1A1B27&stroke=70A5FD&ring=BF91F3&fire=BF91F3&currStreakNum=70A5FD&currStreakLabel=38BDAE&sideNums=70A5FD&sideLabels=38BDAE&dates=38BDAE&border_radius=6" alt="GitHub Streak" width="70%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/output/github-snake-dark.svg" />
@@ -138,25 +142,25 @@
 
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## 🔗 Connect With Me
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://HozaifaDev.github.io/MyPortfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-70A5FD?style=for-the-badge&logo=googlechrome&logoColor=1A1B27)](https://HozaifaDev.github.io/MyPortfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HozaifaMoustafa)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/HozaifaMoustafa)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hozaifamoustafa@gmail.com)
 
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 <div align="center">
 
 ### Thanks for visiting! ⭐
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=100&section=footer&animation=twinkling" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70A5FD,50:38BDAE,100:BF91F3&height=110&section=footer&animation=twinkling" alt="Footer" width="100%" />
 
 </div>
