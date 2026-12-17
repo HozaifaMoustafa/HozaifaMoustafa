@@ -9,6 +9,8 @@ on:
     paths:
       - "scripts/render_profile.py"
       - ".github/workflows/identity.yml"
+      - "scripts/fonts/**"
+      - "brand/*.svg"
 
 permissions:
   contents: write
