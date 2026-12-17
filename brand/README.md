@@ -17,6 +17,7 @@ A constellation **H** (two stems, six round stars). A wind-blown eagle flight fe
 | `mark-tiny-night.svg` / `mark-tiny-light.svg` | 16 px, H only with no feather |
 | `avatar-night-1024.png` / `avatar-light-1024.png` | GitHub, LinkedIn and other profile pictures |
 | `favicon-32.png`, `favicon-16.png`, `apple-touch-icon-180.png` | Portfolio site icons |
+| `mark-28-night.png` / `mark-28-light.png` (+ `@2x`, `@3x`) | 28 px mark (small version) for inline use, such as footers and signatures |
 
 **Don'ts:** don't add a star or a second accent color, don't recolor the H, don't separate the crossbar from the feather's shaft, and don't use the full mark below 48 px.
 
