@@ -14,3 +14,9 @@ The laptop (Dell G3 3500) has a hardware fault and can freeze hard under heavy l
 - **Save often:** commit and push after every small working step, so a freeze loses nothing. Remind Hozaifa to do the same.
 - If the project sits on the **Work drive** (NTFS, /dev/sda5), remind Hozaifa to run `umount-work` before shutting down. After a freeze, `mount-work` clears the dirty flag.
 - **Never** suggest NVIDIA drivers, GPU acceleration, or commands that probe the GPU (lspci -v, lshw, nvidia-smi, nvtop, sensors-detect). The GTX 1650 has failed and is switched off on purpose.
+
+## Always commit and push
+Work may continue in a different chat, session or Claude account at any time, with no memory of this one. GitHub is the only shared memory, so:
+- **After every update, commit and push.** No change is left only on a local disk or in a cloud container, even small ones and doc edits.
+- Update `HANDOFF.md` in the same push when anything about how the profile works or what comes next changes.
+- Before starting work, `git fetch` and `git pull` first: another session may have pushed since.
