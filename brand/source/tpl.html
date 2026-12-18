@@ -1,0 +1,61 @@
+<title>Desert Night logo</title>
+<meta name="claude:search" content="The polished final version of a personal logo: a constellation letter H whose curved crossbar is the shaft of a wind-blown eagle feather, in a night-sky palette. It compares the original sketch with the polished mark and shows it on dark and light, as round avatars, at favicon sizes with simplified small versions, and beside a name. It works like a brand mark presentation board.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#13162e;--pan:#1a1e3d;--ink:#f4efe2;--mut:#a3a5c6;--line:#2a2f57}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:0 auto}
+h1{font:700 clamp(36px,5vw,52px)/1.05 Fraunces,serif;margin:0 0 16px}
+h2{font:700 clamp(28px,3.6vw,40px)/1.1 Fraunces,serif;margin:0 0 8px}
+p{margin:0 0 14px;max-width:68ch}.lead{font-size:18px;color:var(--mut)}
+.c{border-top:1px solid var(--line)}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px;max-width:820px}
+.ba svg,.tile svg{display:block;width:100%;height:auto;border-radius:18px;outline:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:24px;align-items:start}
+.six{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:20px}
+@media(max-width:760px){.six{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.lbl{font-size:13px;color:var(--mut);margin-top:6px}
+.uses{display:flex;flex-direction:column;gap:18px}
+.av{display:flex;align-items:end;gap:14px;flex-wrap:wrap}
+.av svg{border-radius:50%;display:block;outline:1px solid var(--line)}
+.fav{display:flex;align-items:end;gap:10px;flex-wrap:wrap}.fav svg{display:block;border-radius:4px}.gap{width:10px}
+.lock{display:flex;align-items:center;gap:12px;background:#f4efe2;color:#13162e;border-radius:14px;padding:14px 16px}
+.lock.d{background:var(--pan);color:var(--ink)}
+.lock b{font:700 21px/1.05 Fraunces,serif}.lock span{display:block;font-size:13px;opacity:.7;margin-top:4px}
+ul{padding-left:20px;max-width:68ch}li{margin-bottom:10px}
+</style>
+
+<section class="band"><div class="in">
+<h1>The final mark</h1>
+<p class="lead">Same concept, size, position and bend as your sketch. What changed is the craft: the feather, the line and the weights.</p>
+<div class="ba">
+<div>{{SKETCH}}<div class="lbl">Your sketch</div></div>
+<div class="tile">{{BIG_D}}<div class="lbl">Final: blue feather, no star</div></div>
+</div>
+</div></section>
+
+<section class="band c"><div class="in">
+<h2>What I changed</h2>
+<ul>
+<li><b>Feather.</b> The symmetric leaf shape is now a lopsided eagle flight feather: a narrow leading edge on top, a wider trailing edge below, a sharp tip, and two splits on the trailing edge that angle back toward the quill. Its length, angle, bend and position are unchanged. Overall it's a little slimmer, because one side is now narrow.</li>
+<li><b>One line.</b> In the sketch, the crossbar and the shaft were two separate curves, 1–2 px apart, with a jump from 6 px to 16 px at the stems. Now it's one shape. It starts thin at the quill, grows to the stems' weight at the left stem, stays at that weight as the crossbar, and tapers to a point at the tip.</li>
+<li><b>Exact joins.</b> The two middle stars are now placed exactly where the shaft crosses each stem.</li>
+<li><b>Weights.</b> The H keeps your 16 px strokes and stars. The feather is Feather blue: #4f86e0 at 62% on night and #2f62b8 at 40% on light. The H stays solid on top, so it reads first and the feather second. There is no star: blue is the one accent.</li>
+<li><b>Splits are real cuts</b> in the feather's shape, not background-colored lines drawn over it, so they stay clean on any background.</li>
+</ul>
+</div></section>
+
+<section class="band c"><div class="in">
+<h2>At every size</h2>
+<div class="grid">{{GRID}}</div>
+</div></section>
+
+<section class="band c"><div class="in">
+<h2>The small versions</h2>
+<p>Below 48 px the full mark's thin lines turn to mush, so it switches to heavier versions. <b>Small</b> (32 px and the 40 px avatar) keeps the H with its curved crossbar and a stronger feather silhouette. <b>Tiny</b> (16 px) drops the feather completely: only the H with the bend in its crossbar remains, which is what makes it yours.</p>
+<div class="six">{{SMALL}}</div>
+</div></section>

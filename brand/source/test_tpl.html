@@ -1,0 +1,44 @@
+<title>Feather color test</title>
+<meta name="claude:search" content="A test board for a personal logo: a constellation letter H with an eagle feather, compared in three feather colors (starlight, red, blue) and three star placements (none, on the top-right point, at the feather tip). Shown as a matrix on dark and light, then each combination as avatars, favicons and beside a name.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#13162e;--pan:#1a1e3d;--ink:#f4efe2;--mut:#a3a5c6;--line:#2a2f57}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:0 auto}
+h1{font:700 clamp(36px,5vw,52px)/1.05 Fraunces,serif;margin:0 0 16px}
+h2{font:700 clamp(28px,3.6vw,40px)/1.1 Fraunces,serif;margin:0 0 8px}
+p{margin:0 0 14px;max-width:68ch}.lead{font-size:18px;color:var(--mut)}
+.c{border-top:1px solid var(--line)}
+.mx{display:grid;grid-template-columns:110px repeat(3,minmax(0,1fr));gap:12px;margin-top:20px;align-items:center;max-width:900px}
+.ch{font-size:14px;color:var(--mut)}.rh{font-size:15px;font-weight:600}
+.t svg{display:block;width:100%;height:auto;border-radius:14px;outline:1px solid var(--line)}
+@media(max-width:600px){.mx{grid-template-columns:64px repeat(3,minmax(0,1fr));gap:8px}.ch,.rh{font-size:12px}}
+.row{display:grid;grid-template-columns:150px auto auto minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center;padding-block:16px;border-top:1px solid var(--line)}
+@media(max-width:980px){.row{grid-template-columns:1fr 1fr}.rn{grid-column:1/-1}}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+.rn b{display:block}.rn span{color:var(--mut);font-size:14px}
+.av,.fav{display:flex;align-items:end;gap:10px;flex-wrap:wrap}
+.av svg{border-radius:50%;display:block;outline:1px solid var(--line)}.fav svg{display:block;border-radius:4px}
+.lock{display:flex;align-items:center;gap:12px;background:#f4efe2;color:#13162e;border-radius:14px;padding:12px 14px}
+.lock.d{background:var(--pan);color:var(--ink)}
+.lock b{font:700 18px/1.05 Fraunces,serif}.lock span{display:block;font-size:13px;opacity:.7;margin-top:3px}
+</style>
+
+<section class="band"><div class="in">
+<h1>Feather colors and the star, tested</h1>
+<p class="lead">The polished mark stays exactly as approved. Only two things change here: the feather's color (rows) and whether there's a star (columns). The star is the Desert Night lantern color.</p>
+<h2 style="margin-top:28px">On night</h2>
+{{MD}}
+<h2 style="margin-top:36px">On light</h2>
+{{ML}}
+</div></section>
+
+<section class="band c"><div class="in">
+<h2>Each combination at real sizes</h2>
+<p>Avatar at 96, 64 and 40 px plus 64 px on light, favicon at 48, 32 and 16 px, and next to your name.</p>
+{{ROWS}}
+</div></section>
