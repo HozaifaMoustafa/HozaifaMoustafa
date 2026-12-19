@@ -99,12 +99,21 @@ def build():
         r = 2.4 + 3.2 * (v - 1) / (END - 1)
         out.append(f'<circle cx="{x_of(t):.1f}" cy="{y_of(v):.1f}" r="{r:.1f}" fill="{STARLIGHT}"/>')
     ex, ey = x_of(365), y_of(END)
-    out.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="16" fill="{STARLIGHT}" opacity=".12"/>')
-    out.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="10" fill="none" stroke="{STARLIGHT}" stroke-width="1" opacity=".45"/>')
+    # Day 365 gets a real star: a four-point sparkle with a fainter diagonal one behind it.
+    def sparkle(cx, cy, R, r, rot):
+        pts = []
+        for i in range(8):
+            a = math.radians(rot + 45 * i)
+            d = R if i % 2 == 0 else r
+            pts.append((cx + d * math.sin(a), cy - d * math.cos(a)))
+        return path(pts) + " Z"
+    out.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="20" fill="{STARLIGHT}" opacity=".10" filter="url(#soft)"/>')
+    out.append(f'<path d="{sparkle(ex, ey, 13, 2.2, 45)}" fill="{STARLIGHT}" opacity=".5"/>')
+    out.append(f'<path d="{sparkle(ex, ey, 24, 3.4, 0)}" fill="{STARLIGHT}"/>')
 
     # Labels.
-    out.append(f'<text x="{ex + 26:.0f}" y="{ey + 12:.0f}" font-family="{SERIF}" font-weight="600" font-size="36" fill="{STARLIGHT}">37.78</text>')
-    out.append(f'<text x="{ex + 27:.0f}" y="{ey + 36:.0f}" font-family="{SANS}" font-size="14" fill="{MUTED}">day 365</text>')
+    out.append(f'<text x="{ex + 34:.0f}" y="{ey + 12:.0f}" font-family="{SERIF}" font-weight="600" font-size="36" fill="{STARLIGHT}">37.78</text>')
+    out.append(f'<text x="{ex + 35:.0f}" y="{ey + 36:.0f}" font-family="{SANS}" font-size="14" fill="{MUTED}">day 365</text>')
     out.append(f'<text x="{X0}" y="{BASE + 24}" font-family="{SANS}" font-size="14" fill="{MUTED}">day 1</text>')
     out.append(f'<text x="{X1}" y="{BASE + 24}" text-anchor="end" font-family="{SANS}" font-size="14" fill="{DUNE}" opacity=".85">'
                f'0.99<tspan dy="-7" font-size="10">365</tspan><tspan dy="7"> = 0.03</tspan></text>')

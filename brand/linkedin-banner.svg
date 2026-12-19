@@ -205,10 +205,11 @@
 <circle cx="1301.7" cy="187.8" r="4.1" fill="#f4efe2"/>
 <circle cx="1365.8" cy="139.5" r="4.7" fill="#f4efe2"/>
 <circle cx="1430.0" cy="74.0" r="5.6" fill="#f4efe2"/>
-<circle cx="1430.0" cy="74.0" r="16" fill="#f4efe2" opacity=".12"/>
-<circle cx="1430.0" cy="74.0" r="10" fill="none" stroke="#f4efe2" stroke-width="1" opacity=".45"/>
-<text x="1456" y="86" font-family="FrauncesD,Georgia,serif" font-weight="600" font-size="36" fill="#f4efe2">37.78</text>
-<text x="1457" y="110" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#a3a5c6">day 365</text>
+<circle cx="1430.0" cy="74.0" r="20" fill="#f4efe2" opacity=".10" filter="url(#soft)"/>
+<path d="M1439.2,64.8 L1432.2,74.0 L1439.2,83.2 L1430.0,76.2 L1420.8,83.2 L1427.8,74.0 L1420.8,64.8 L1430.0,71.8 Z" fill="#f4efe2" opacity=".5"/>
+<path d="M1430.0,50.0 L1432.4,71.6 L1454.0,74.0 L1432.4,76.4 L1430.0,98.0 L1427.6,76.4 L1406.0,74.0 L1427.6,71.6 Z" fill="#f4efe2"/>
+<text x="1464" y="86" font-family="FrauncesD,Georgia,serif" font-weight="600" font-size="36" fill="#f4efe2">37.78</text>
+<text x="1465" y="110" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#a3a5c6">day 365</text>
 <text x="660" y="342" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#a3a5c6">day 1</text>
 <text x="1430" y="342" text-anchor="end" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#d9c7a0" opacity=".85">0.99<tspan dy="-7" font-size="10">365</tspan><tspan dy="7"> = 0.03</tspan></text>
 <text x="654" y="168" font-family="FrauncesD,Georgia,serif" font-weight="600" font-size="108" fill="#f4efe2" letter-spacing="-2">1.01<tspan dy="-52" font-size="44" fill="#6f9bea" letter-spacing="0">365</tspan></text>
