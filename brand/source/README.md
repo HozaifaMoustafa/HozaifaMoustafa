@@ -10,6 +10,7 @@ The scripts that generate the constellation-H mark in `brand/`. The finished fil
 | `test.py` + `test_tpl.html` | The colour and variant test page (feather colours, star on or off). Writes `test.html`. |
 | `png.js` | Avatar, favicon and apple-touch PNGs from the SVGs (Playwright). |
 | `png28.js` | The 28 px PNGs at 1×, 2× and 3×. |
+| `banner.py` + `banner_png.js` | The LinkedIn banner: `python3 banner.py ../linkedin-banner.svg && node banner_png.js ..` |
 | `sketch.svg`, `sketch_inner.txt` | Hozaifa's original sketch that the mark was polished from. |
 
 ## Fixed geometry (don't change without a reason)
