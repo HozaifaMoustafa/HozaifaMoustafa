@@ -26,7 +26,7 @@ SERIF = "FrauncesD,Georgia,serif"
 SANS = "'Inter','Segoe UI',Helvetica,Arial,sans-serif"
 
 # The chart. Left of x0 stays quiet: LinkedIn's profile photo covers the lower left.
-X0, X1, BASE, TOP = 660, 1430, 318, 74
+X0, X1, BASE, TOP = 660, 1396, 318, 74
 END = 1.01 ** 365            # 37.78
 LOW = 0.99 ** 365            # 0.026
 
@@ -112,17 +112,17 @@ def build():
     out.append(f'<path d="{sparkle(ex, ey, 24, 3.4, 0)}" fill="{STARLIGHT}"/>')
 
     # Labels.
-    out.append(f'<text x="{ex + 34:.0f}" y="{ey + 12:.0f}" font-family="{SERIF}" font-weight="600" font-size="36" fill="{STARLIGHT}">37.78</text>')
-    out.append(f'<text x="{ex + 35:.0f}" y="{ey + 36:.0f}" font-family="{SANS}" font-size="14" fill="{MUTED}">day 365</text>')
-    out.append(f'<text x="{X0}" y="{BASE + 24}" font-family="{SANS}" font-size="14" fill="{MUTED}">day 1</text>')
-    out.append(f'<text x="{X1}" y="{BASE + 24}" text-anchor="end" font-family="{SANS}" font-size="14" fill="{DUNE}" opacity=".85">'
-               f'0.99<tspan dy="-7" font-size="10">365</tspan><tspan dy="7"> = 0.03</tspan></text>')
+    out.append(f'<text x="{ex + 34:.0f}" y="{ey + 16:.0f}" font-family="{SERIF}" font-weight="600" font-size="48" fill="{STARLIGHT}">37.78</text>')
+    out.append(f'<text x="{ex + 35:.0f}" y="{ey + 44:.0f}" font-family="{SANS}" font-size="18" fill="{MUTED}">day 365</text>')
+    out.append(f'<text x="{X0}" y="{BASE + 26}" font-family="{SANS}" font-size="18" fill="{MUTED}">day 1</text>')
+    out.append(f'<text x="{X1}" y="{BASE + 26}" text-anchor="end" font-family="{SANS}" font-size="18" fill="{DUNE}" opacity=".85">'
+               f'0.99<tspan dy="-8" font-size="12">365</tspan><tspan dy="8"> = 0.03</tspan></text>')
 
     # The equation, top left of the chart where the curve is still flat.
     out.append(f'<text x="{X0 - 6}" y="168" font-family="{SERIF}" font-weight="600" font-size="108" fill="{STARLIGHT}" letter-spacing="-2">'
                f'1.01<tspan dy="-52" font-size="44" fill="{FEATHER_LINE}" letter-spacing="0">365</tspan></text>')
-    out.append(f'<text x="{X0}" y="214" font-family="{SANS}" font-size="22" fill="{MUTED}">One percent better, every day.</text>')
-    out.append(f'<text x="{X0}" y="250" font-family="{SANS}" font-size="16" fill="{FEATHER_LINE}" letter-spacing=".3">hozaifamoustafa.vercel.app</text>')
+    out.append(f'<text x="{X0}" y="222" font-family="{SANS}" font-size="30" fill="{MUTED}">One percent better, every day.</text>')
+    out.append(f'<text x="{X0}" y="264" font-family="{SANS}" font-size="24" fill="{FEATHER_LINE}" letter-spacing=".3">hozaifamoustafa.vercel.app</text>')
 
     out.append("</svg>")
     return "\n".join(out)
