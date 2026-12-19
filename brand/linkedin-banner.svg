@@ -214,4 +214,5 @@
 <text x="1430" y="342" text-anchor="end" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#d9c7a0" opacity=".85">0.99<tspan dy="-7" font-size="10">365</tspan><tspan dy="7"> = 0.03</tspan></text>
 <text x="654" y="168" font-family="FrauncesD,Georgia,serif" font-weight="600" font-size="108" fill="#f4efe2" letter-spacing="-2">1.01<tspan dy="-52" font-size="44" fill="#6f9bea" letter-spacing="0">365</tspan></text>
 <text x="660" y="214" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#a3a5c6">One percent better, every day.</text>
+<text x="660" y="250" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#6f9bea" letter-spacing=".3">hozaifamoustafa.vercel.app</text>
 </svg>

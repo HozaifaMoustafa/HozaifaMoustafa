@@ -122,6 +122,7 @@ def build():
     out.append(f'<text x="{X0 - 6}" y="168" font-family="{SERIF}" font-weight="600" font-size="108" fill="{STARLIGHT}" letter-spacing="-2">'
                f'1.01<tspan dy="-52" font-size="44" fill="{FEATHER_LINE}" letter-spacing="0">365</tspan></text>')
     out.append(f'<text x="{X0}" y="214" font-family="{SANS}" font-size="22" fill="{MUTED}">One percent better, every day.</text>')
+    out.append(f'<text x="{X0}" y="250" font-family="{SANS}" font-size="16" fill="{FEATHER_LINE}" letter-spacing=".3">hozaifamoustafa.vercel.app</text>')
 
     out.append("</svg>")
     return "\n".join(out)
