@@ -78,20 +78,13 @@ Your local `gh` token can read private data. The script still only asks for publ
 
 ## Continue on your own computer
 
-Your local copy may still be at the old version, from before the Desert Night work. Paste this into Claude Code, started in your local `HozaifaMoustafa` folder, and it will do the sync for you:
-
-> Sync this folder with GitHub. Run `git status`, and if there are local changes, `git stash` them and tell me. Then `git fetch origin`, `git checkout main`, `git pull`, and merge the branch `claude/handoff-continuation-k5ixw6` into main (it should fast-forward). Show me the result before pushing, then push main. After that, read HANDOFF.md and brand/README.md and tell me where we are.
-
-Or do it by hand:
+`main` is up to date with all the Desert Night work, including the LinkedIn banner (merged 2026-12-21). On your computer:
 
 ```bash
 cd path/to/HozaifaMoustafa
-git status                     # if it lists changes: git stash
-git fetch origin
+git status          # if it lists changes: git stash
 git checkout main
 git pull
-git merge claude/handoff-continuation-k5ixw6     # adds the 28 px PNGs, brand/source/, CLAUDE.md
-git push
 ```
 
-From then on, work on `main`: `git add -A && git commit -m "..." && git push`. A push that touches the script, fonts or brand SVGs re-renders the panels automatically.
+Work on `main` from then on: `git add -A && git commit -m "..." && git push`. A push that touches the script, fonts or brand SVGs re-renders the panels automatically.
