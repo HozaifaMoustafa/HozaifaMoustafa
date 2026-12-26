@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import base64
 import datetime as dt
+import http.client
 import json
 import os
 import re
@@ -152,6 +153,48 @@ def fetch() -> dict:
     if fixture:
         return json.loads(Path(fixture).read_text())
     return gql(QUERY, {"login": USER})["user"]
+
+
+# ---------------------------------------------------------------- GitRanks
+# gitranks.com publishes the ranks only as a badge image whose text is drawn as outlines. We take those
+# outlines (ranks and labels) and set them in our own panel, so the numbers are always GitRanks' own.
+# The badge's avatar and logo are left out. No numbers are stored or guessed here.
+RANKS_BADGE = f"https://gitranks.com/badge/user/{USER}/profile-card.svg"
+RANKS_PUBLISHED = f"https://raw.githubusercontent.com/{USER}/{USER}/identity/"
+UA = {"User-Agent": "profile-readme-renderer"}
+
+
+def get_text(url: str) -> str:
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+        return r.read(1_000_000).decode("utf-8")
+
+
+def parse_ranks(badge: str) -> list[tuple[str, str]]:
+    """[(rank outline, label outline), ...] from the badge's dark half: worldwide first, then the rest."""
+    start = badge.index('<g class="d">')
+    paths = re.findall(r'<path fill="#[0-9a-f]{6}" d="([MLQCHVZ0-9 .,-]+)"', badge[start:])
+    # site name, login, then rank/label pairs
+    texts = paths[2:]
+    if not 2 <= len(texts) <= 8 or len(texts) % 2:
+        raise ValueError(f"unexpected badge layout: {len(paths)} text outlines")
+    return list(zip(texts[::2], texts[1::2]))
+
+
+def fetch_ranks() -> list[tuple[str, str]] | None:
+    fixture = os.environ.get("RANKS_FIXTURE")
+    try:
+        return parse_ranks(Path(fixture).read_text() if fixture else get_text(RANKS_BADGE))
+    except (OSError, ValueError, http.client.HTTPException) as e:  # URLError is an OSError
+        print(f"::warning::GitRanks badge not read ({e}); keeping the last published panel")
+        return None
+
+
+def bounds(d: str) -> tuple[float, float, float, float]:
+    """x0, y0, x1, y1 of an outline (absolute M/L/Q/C points)."""
+    if re.search("[HV]", d):
+        raise ValueError("unexpected path commands")
+    n = [float(v) for v in re.findall(r"-?[0-9.]+", d)]
+    return min(n[::2]), min(n[1::2]), max(n[::2]), max(n[1::2])
 
 
 # ---------------------------------------------------------------- helpers
@@ -352,6 +395,40 @@ def contributions(user: dict) -> str:
     return svg(w, h, body, f"{total} contributions in the last year", style, serif=True)
 
 
+def outline(d: str, px: float, baseline: float, scale: float, base: float, color: str) -> str:
+    """Draw a badge outline at px, with its own baseline (`base`) moved to `baseline`."""
+    x0 = bounds(d)[0]
+    return (f'<path transform="translate({px:.2f} {baseline:.2f}) scale({scale:.4f}) '
+            f'translate({-x0:.2f} {-base:.2f})" fill="{color}" d="{d}"/>')
+
+
+def ranks(items: list[tuple[str, str]] | None) -> str:
+    """GitHub ranks from GitRanks, one column per rank."""
+    w, h = W, 172
+    today = dt.date.today()
+    note = f"From gitranks.com, updated {fmt_date(today.isoformat())}" if items else "See my live ranks on gitranks.com"
+    body = (panel(w, h) + dust([(330, 26, 1.2), (520, 40, 1), (806, 96, 1.2)]) + heading("GitHub ranks")
+            + f'<text x="{w-28}" y="42" text-anchor="end" class="s" font-size="13" fill="{T["MUTED"]}">↗</text>')
+    items = items or []
+    col = (w - 56) / max(len(items), 1)
+    for i, (rank, label) in enumerate(items):
+        px = 28 + i * col
+        # digits sit between the '#' top and the baseline; the first contour is the '#', which has no descender
+        hash_ = rank[:rank.index("Z") + 1]
+        base = bounds(hash_)[3]
+        scale = 24 / (base - bounds(hash_)[1])
+        # labels: the first letter always sits on the baseline
+        lx0, _, lx1, _ = bounds(label)
+        lbase = bounds(label[:label.index("Z") + 1])[3]
+        lscale = min(1.15, (col - 24) / (lx1 - lx0))
+        body += outline(rank, px, 104, scale, base, T["TEXT"])
+        body += outline(label, px, 126, lscale, lbase, T["MUTED"])
+        if i:
+            body += f'<line x1="{px-24:.1f}" y1="76" x2="{px-24:.1f}" y2="130" stroke="{T["LINE"]}"/>'
+    body += f'<text x="28" y="{h-16}" class="s" font-size="11" fill="{T["DIM"]}">{x(note)}</text>'
+    return svg(w, h, body, "GitHub ranks from GitRanks", serif=True)
+
+
 def languages(user: dict) -> str:
     repos = user["repositories"]["nodes"]
     sizes: dict[str, int] = {}
@@ -441,6 +518,7 @@ def footer() -> str:
 # ---------------------------------------------------------------- main
 def main() -> None:
     user = fetch()
+    rank_items = fetch_ranks()
     OUT.mkdir(parents=True, exist_ok=True)
     by_name = {r["name"]: r for r in user["repositories"]["nodes"]}
     n = 0
@@ -456,6 +534,12 @@ def main() -> None:
             "section-work": section("Selected work"),
             "footer": footer(),
         }
+        files["ranks"] = ranks(rank_items)
+        if rank_items is None:  # keep yesterday's panel, with its own date, when there is one
+            try:
+                files["ranks"] = get_text(f"{RANKS_PUBLISHED}ranks{suffix}.svg")
+            except (OSError, http.client.HTTPException):
+                pass
         for f, text, primary in CHIPS:
             files[f] = chip(text, primary)
         for i, (name, cat, title, tech) in enumerate(FEATURED, 1):

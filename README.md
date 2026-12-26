@@ -8,6 +8,8 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/contributions-light.svg"><img src="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/contributions.svg" alt="Contributions in the last year" width="100%" /></picture>
 
+<a href="https://gitranks.com/profile/HozaifaMoustafa"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/ranks-light.svg"><img src="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/ranks.svg" alt="My GitHub ranks on GitRanks, updated daily" width="100%" /></picture></a>
+
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/languages-light.svg"><img src="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/languages.svg" alt="Languages" width="49%" /></picture> <a href="https://github.com/HozaifaMoustafa?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/recent-light.svg"><img src="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/recent.svg" alt="Recently pushed repositories" width="49%" /></picture></a>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/section-work-light.svg"><img src="https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/section-work.svg" alt="Selected work" width="100%" /></picture>

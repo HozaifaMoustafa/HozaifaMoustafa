@@ -12,6 +12,7 @@ The profile README is a stack of SVG panels in the **Desert Night** identity (se
 | Link chips | `chip-portfolio.svg`, `chip-linkedin.svg`, `chip-email.svg`, `chip-resume.svg` | Static |
 | Stack (two scrolling rows) | `stack.svg` | Static list in the script |
 | Contributions (one star per day + streaks) | `contributions.svg` | Contribution calendar, last 12 months |
+| GitHub ranks | `ranks.svg` | The public GitRanks badge, read daily (see Gotchas) |
 | Languages | `languages.svg` | Bytes per language across public repos, notebooks excluded |
 | Recently pushed | `recent.svg` | Last 4 pushed public repos, without the profile repo |
 | Selected work | `section-work.svg`, `project-1..3.svg` | Live star counts, text from the script |
@@ -59,6 +60,7 @@ Your local `gh` token can read private data. The script still only asks for publ
 ## Gotchas
 
 - **The raw file cache.** `raw.githubusercontent.com` caches responses, 404s included, for about 5 minutes. A fresh render can look stale or missing for a few minutes.
+- **GitRanks panel.** GitRanks only publishes a badge image with its text drawn as outlines, so `parse_ranks()` lifts those outlines and sets them in our panel. The avatar is left out on purpose (no photo). If the badge can't be read or its layout changes, the run logs a warning and keeps the last published panel with its old date. Preview with `RANKS_FIXTURE=badge.svg`. The portfolio site has its own copy of this logic in `src/lib/gitranks.ts`.
 - **Fonts.** SVGs shown as `<img>` can't load web fonts, so Fraunces (headings) is embedded as a small Latin-only subset from `scripts/fonts/` (SIL OFL, license alongside). Body text and mono use system font stacks, so they vary slightly by OS. Characters outside basic Latin fall back to Georgia in headings.
 - **Text width.** Chip and label widths assume monospace characters are 0.6 em wide. Very long chip labels or project titles can overflow; check a local preview.
 - **Language bar.** Jupyter Notebook is left out because saved outputs made it about 90% of all bytes.
