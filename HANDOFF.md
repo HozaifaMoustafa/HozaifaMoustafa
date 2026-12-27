@@ -30,6 +30,8 @@ scripts/render_profile.py  ──►  dist/*.svg  ──►  identity branch  �
 - **`.github/workflows/identity.yml`** runs the script with the built-in `GITHUB_TOKEN`. It then force-publishes `dist/` to the `identity` branch with `crazy-max/ghaction-github-pages` (no history kept).
 - **`README.md`** only references `https://raw.githubusercontent.com/HozaifaMoustafa/HozaifaMoustafa/identity/<file>.svg`. Chips and project cards are wrapped in links, because links inside an SVG don't work when GitHub shows it as an `<img>`.
 
+The Portfolio chip links to https://hozaifamoustafa.vercel.app and Email to hozaifa.dev@gmail.com (since 2026-12-27).
+
 ## Changing things
 
 All the wording lives at the top of `scripts/render_profile.py`:
