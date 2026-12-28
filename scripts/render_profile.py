@@ -56,7 +56,7 @@ CHIPS = [  # (file, label, primary)
 
 FEATURED = [  # (repo, category, display title, tech line)
     ("nyc-taxi-weather-pipeline", "Data engineering", "NYC Taxi × Weather",
-     "Airflow · dbt · PySpark · GCP"),
+     "Airflow · dbt · Databricks"),
     ("personal-os", "Tooling", "personal-os",
      "Python · Claude Code · 396 tests"),
     ("hozaifamoustafa-resume-latex", "Open source", "LaTeX Resume",
@@ -64,7 +64,7 @@ FEATURED = [  # (repo, category, display title, tech line)
 ]
 FEATURED_DESC = {
     "nyc-taxi-weather-pipeline": ["Taxi demand vs weather, from raw",
-                                  "ingestion to a cloud warehouse."],
+                                  "files to a public dashboard."],
     "personal-os": ["A lane-based operating system for",
                     "students, run with Claude Code."],
     "hozaifamoustafa-resume-latex": ["The template behind my resume.",
