@@ -42,7 +42,7 @@ FOCUS = "data · ml · web"
 
 STACK_ROWS = [
     ["Python", "SQL", "Pandas", "NumPy", "scikit-learn", "Jupyter", "PySpark",
-     "Airflow", "dbt", "PostgreSQL", "Docker", "Google Cloud"],
+     "Airflow", "dbt", "Databricks", "Kafka", "PostgreSQL", "Docker"],
     ["TypeScript", "JavaScript", "React", "Node.js", "Express", "Django",
      "Spring Boot", "MongoDB", "MySQL", "Linux", "LaTeX", "Claude Code"],
 ]
